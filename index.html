@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Tanulók szűrése és táblázata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tanulók listája</h1>
+
+        <div class="szurok">
+            <div class="mezo">
+                <label for="evfolyam-szuro">Évfolyam:</label>
+                <select id="evfolyam-szuro">
+                    <option value="mind">Mind (9–13)</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                    <option value="13">13</option>
+                </select>
+            </div>
+
+            <div class="mezo">
+                <label for="osztaly-szuro">Osztály:</label>
+                <select id="osztaly-szuro">
+                    <option value="mind">Mind (A–F)</option>
+                    <option value="A">A</option>
+                    <option value="B">B</option>
+                    <option value="C">C</option>
+                    <option value="D">D</option>
+                    <option value="E">E</option>
+                    <option value="F">F</option>
+                </select>
+            </div>
+
+            <div class="mezo">
+                <label for="eletkor-tol">Életkor tól: <span id="tol-ertek">14</span></label>
+                <input type="range" id="eletkor-tol" min="14" max="20" value="14">
+            </div>
+
+            <div class="mezo">
+                <label for="eletkor-ig">Életkor ig: <span id="ig-ertek">20</span></label>
+                <input type="range" id="eletkor-ig" min="14" max="20" value="20">
+            </div>
+
+            <button type="button" id="alaphelyzet-gomb">Szűrők törlése</button>
+        </div>
+
+        <p id="statisztika">Megjelenített tanulók: 0 fő</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Név</th>
+                    <th>évf.</th>
+                    <th>oszt.</th>
+                    <th>életkor</th>
+                    <th>átlag</th>
+                </tr>
+            </thead>
+            <tbody id="tanulok-torzs">
+                <!-- Ide kerülnek a sorok JS-ből -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
